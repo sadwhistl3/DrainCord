@@ -8,7 +8,7 @@
  * @invite dHaSxn3
  */
 /* IMPORT CSS */
-@import url("./main.css");
+@import url("https://raw.githubusercontent.com/sadwhistl3/DrainCord/refs/heads/main/main.css");
 @import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
 /* SETTINGS */
 :root {
@@ -25,7 +25,7 @@
   --offline-color: #808080; /* offline/invisible status color (hex, rgb or hsl) [default: #808080] */
   /* APP BACKGROUND */
   --background-shading-percent: 100%; /* app background shading amount (0 for complete smoothness) [default: 100%] */
-  --background-image: url(https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/019ae071-98e2-72dc-9f4a-d9ab588547f7/1775830384191-019d77bc-7e2f-736b-8fcd-a5bf833b853d.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=75514238966d6677c3874ef9149f1398%2F20260410%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260410T141304Z&X-Amz-Expires=3600&X-Amz-Signature=ae9d935b5e8133aff1819819c6fdf26db5927a82ee0f99152392906a0c658a9f&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject); /* app background image (link must be HTTPS) [default: url(https://clearvision.github.io/images/sapphire.jpg)]*/
+  --background-image: url(https://raw.githubusercontent.com/sadwhistl3/DrainCord/refs/heads/main/gray_e.jpeg); /* app background image (link must be HTTPS) [default: url(https://clearvision.github.io/images/sapphire.jpg)]*/
   --background-position: center; /* app background position [default: center] */
   --background-size: cover; /* app background size (px) [default: cover] */
   --background-attachment: fixed; /* app background attachment [default: fixed] */
@@ -43,7 +43,7 @@
   --user-modal-attachment: var(--background-attachment); /* user modal background attachment [default: var(--background-attachment)] */
   --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: var(--background-filter);] */
   /* HOME ICON */
-  --home-icon: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiaWS8uB6joLMH58wfpatbvaTUOUmrv90sRSQ2b2WksO3fe7IkMb-0geNouNktpO0xQa0qmFNhRfCvzWHhyVgL30JecZ7PG5rPYvkNzA&s=10); /* home button icon (link must be HTTPS) [default: url(https://clearvision.github.io/icons/discord.svg)]*/
+  --home-icon: url(https://raw.githubusercontent.com/sadwhistl3/DrainCord/refs/heads/main/DG_logo.webp); /* home button icon (link must be HTTPS) [default: url(https://clearvision.github.io/icons/discord.svg)]*/
   --home-size: cover; /* home button icon size (px) [default:cover] */
   /* FONTS */
   --main-font: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* main font for app (font must be installed) [default: gg sans, Helvetica Neue, Helvetica, Arial, sans-serif] */
